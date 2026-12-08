@@ -1,4 +1,4 @@
-# aibijia-apk
+# aibijia-apk-demo
 爱比价软件
 功能概览：
 文字或截图搜索：输入「商品名称」，或直接传商品截图
